@@ -1,0 +1,12 @@
+{
+	"name": "chrome-dev-control",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Bash-invokable Chrome DevTools scripts for AI agents. No MCP setup needed.",
+	"author": "Nico Bailon",
+	"license": "MIT",
+	"dependencies": {
+		"mcporter": "^0.5.0",
+		"sharp": "^0.34.5"
+	}
+}
